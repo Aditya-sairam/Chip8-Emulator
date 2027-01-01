@@ -1,0 +1,16 @@
+[package]
+name = "chip8-core"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "chip8_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "chip8"
+path = "src/main.rs"
+
+[dependencies]
+# Part E: add your window/graphics crate here, e.g. minifb, pixels or macroquad.
+minifb = "0.29"
